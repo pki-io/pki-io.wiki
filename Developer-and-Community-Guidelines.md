@@ -4,6 +4,7 @@
 * Everyone has a voice
 * Be polite
 
+# Licensing and copyright
 # Development
 
 * Use standard Go coding conventions
