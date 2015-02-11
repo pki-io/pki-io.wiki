@@ -3,6 +3,7 @@
 * EoP Instructions can be found here: http://blogs.microsoft.com/cybertrust/2010/03/02/announcing-elevation-of-privilege-the-threat-modeling-game/
 * Original game download: http://www.microsoft.com/en-us/download/details.aspx?id=20303
 * Online game tool: http://eopgame.herokuapp.com
+* Threat modelling book: http://www.threatmodelingbook.com/
 
 # Card 1 - 10 of Repudiation - Fraser Scott - 20150211
 
