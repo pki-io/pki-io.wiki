@@ -16,4 +16,4 @@ An unauthenticated API user makes an API call with arbitrary data in the public 
 
 ## Threat
 
-The API system administrators have turned on remote syslog to a central syslog server and use unauthenticated UDP. The attacker spoofs the API server source address and sends arbitrary data to the syslog server.
+The API system administrators have turned on remote syslog to a central syslog server (not shown) and use unauthenticated UDP. The attacker spoofs the API server source address and sends arbitrary data to the syslog server.
