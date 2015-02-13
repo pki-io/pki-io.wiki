@@ -26,4 +26,10 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=2&m=69a6e591fcaf0ad
 
 > You've invented a new Repudiation attack
 
+Invented threat:
+
+> Logs fail to contain temporally sensitive state information obtained up at the time of creation. Log analysis uses current state data without acknowledging that it may be incorrect. For example, log analysis looks up the geolocation for an IP address for an event which took place 6 months prior. However, 3 months prior the records for the IP range changed and the original geolocation details weren't recorded, resulting in possible false attribution.
+
 ## Threat
+
+If logging IP addresses for audit purposes, for example when a node self-registers with the API, not logging the current reverse DNS hostname could later result false attribution if the hostname change isn't recorded elsewhere. Of course, a dns lookup (hopefully cahced) would be relatively expensive, and probably not that useful in our case.
