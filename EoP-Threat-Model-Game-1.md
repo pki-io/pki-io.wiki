@@ -33,3 +33,12 @@ Invented threat:
 ## Threat
 
 If logging IP addresses for audit purposes, for example when a node self-registers with the API, not logging the current reverse DNS hostname could later result false attribution if the hostname change isn't recorded elsewhere. Of course, a dns lookup (hopefully cahced) would be relatively expensive, and probably not that useful in our case.
+
+# Card 3 - 3 of Denial of Service - Fraser Scott - 20150213
+
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=3&m=644e81dd596104d110c592713a4c7a316d7402f3
+
+> An attacker can make a client unavailable or unusable but the problem goes away when the attacker stops
+
+## Threat
+
