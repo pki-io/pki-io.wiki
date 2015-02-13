@@ -32,7 +32,7 @@ Invented threat:
 
 ## Threat
 
-If logging IP addresses for audit purposes, for example when a node self-registers with the API, not logging the current reverse DNS hostname could later result false attribution if the hostname change isn't recorded elsewhere. Of course, a dns lookup (hopefully cahced) would be relatively expensive, and probably not that useful in our case.
+If logging IP addresses for audit purposes, for example when a node self-registers with the API, not logging the current reverse DNS hostname could later result false attribution if the hostname change isn't recorded elsewhere. Of course, a dns lookup (hopefully cached) would be relatively expensive, and probably not that useful in our case.
 
 # Card 3 - 3 of Denial of Service - Fraser Scott - 20150213
 
@@ -42,3 +42,8 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=3&m=644e81dd596104d
 
 ## Threat
 
+Unable to deploy new or updated certificates to affected client server. Revocation would still be possible.
+
+## Threat
+
+If the client is an administrator or admin process then the DoS would prevent all management from that admin. The attacker could use this to prevent revocations during an attack that a revocation would eliminate. Having multiple admins would mitigate this threat as long as another admin were available.
