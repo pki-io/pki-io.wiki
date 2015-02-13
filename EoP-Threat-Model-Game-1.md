@@ -19,3 +19,11 @@ An unauthenticated API user makes an API call with arbitrary data in the public 
 ## Threat
 
 The API system administrators have turned on remote syslog to a central syslog server (not shown) and use unauthenticated UDP. The attacker spoofs the API server source address and sends arbitrary data to the syslog server.
+
+# Card 2 - Ace of Repudiation - Fraser Scott - 20150213
+
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=2&m=69a6e591fcaf0ad54719edd5cb0e7d654092ed5e
+
+> You've invented a new Repudiation attack
+
+## Threat
