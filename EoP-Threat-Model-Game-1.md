@@ -6,7 +6,8 @@
 * Online game tool: http://eopgame.herokuapp.com
 * Threat modelling book: http://www.threatmodelingbook.com/
 
-# Card 1 - 10 of Repudiation - Fraser Scott - 20150211
+# Card 1 - 10 of Repudiation
+_Fraser Scott 20150211_
 
 Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=1&m=3ab4a645e3af6117d741dd7defcfe53ff783a1b0
 
@@ -20,7 +21,8 @@ An unauthenticated API user makes an API call with arbitrary data in the public 
 
 The API system administrators have turned on remote syslog to a central syslog server (not shown) and use unauthenticated UDP. The attacker spoofs the API server source address and sends arbitrary data to the syslog server.
 
-# Card 2 - Ace of Repudiation - Fraser Scott - 20150213
+# Card 2 - Ace of Repudiation
+_Fraser Scott 20150213_
 
 Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=2&m=69a6e591fcaf0ad54719edd5cb0e7d654092ed5e
 
@@ -34,7 +36,8 @@ Invented threat:
 
 If logging IP addresses for audit purposes, for example when a node self-registers with the API, not logging the current reverse DNS hostname could later result false attribution if the hostname change isn't recorded elsewhere. Of course, a dns lookup (hopefully cached) would be relatively expensive, and probably not that useful in our case.
 
-# Card 3 - 3 of Denial of Service - Fraser Scott - 20150213
+# Card 3 - 3 of Denial of Service
+_Fraser Scott 20150213_
 
 Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=3&m=644e81dd596104d110c592713a4c7a316d7402f3
 
