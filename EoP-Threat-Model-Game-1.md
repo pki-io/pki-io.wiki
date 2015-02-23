@@ -58,6 +58,18 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=4&m=5dfe19d542adc9c
 
 > You've invented a new Information Disclosure attack
 
+Invented threat:
+
+> An attacker can access sensitive data by reading the memory of a running process.
+
+## Threat
+
+An attacker compromises an admin and is able to recover admin private keys. 
+
+Possible mitigations
+* Hardware Security Module
+* Recovery from a compromised admin
+
 # Card 5 - 5 of Spoofing
 _Fraser Scott 20150223_
 
@@ -70,3 +82,8 @@ A classic example of this would be SSLstrip. A client first goes to a website us
 ## Threat
 
 Admin or node entity refers to another entity (lets say, the Org) using the entity's ID. For example, to obtain data from the API. Then the entity should verify the data using the Org's public signing key. The way of identifying the Org has changed from ID to public signing key. An attacker could possibly take advantage of this by spoofing the original ID, or by changing the data that is downloaded so that something unexpected is verified.
+
+Possible mitigations:
+
+* Use cryptography to prevent tampering of channels and ensure that trust is bootstrapped appropriately
+* Derive ID from keys pairs so that the two are inherently linked. 
