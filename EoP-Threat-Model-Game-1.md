@@ -65,3 +65,8 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=5&m=91152a2df9276b9
 
 > An attacker can confuse a client because there are too many ways to identify a server
 
+A classic example of this would be SSLstrip. A client first goes to a website using HTTP, and basically identifies the server via DNS. Then they go to log in, are redirected to a HTTP site, and end up identifying the server using the X.509 subject. SSLstrip works by preventing the latter and spoofing the TLS security using tricks like lock icon etc.
+
+## Threat
+
+Admin or node entity refers to another entity (lets say, the Org) using the entity's ID. For example, to obtain data from the API. Then the entity should verify the data using the Org's public signing key. The way of identifying the Org has changed from ID to public signing key. An attacker could possibly take advantage of this by spoofing the original ID, or by changing the data that is downloaded so that something unexpected is verified.
