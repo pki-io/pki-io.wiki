@@ -50,3 +50,18 @@ Unable to deploy new or updated certificates to affected client server. Revocati
 ## Threat
 
 If the client is an administrator or admin process then the DoS would prevent all management from that admin. The attacker could use this to prevent revocations during an attack that a revocation would eliminate. Having multiple admins would mitigate this threat as long as another admin were available.
+
+# Card 4 - Ace of Information Disclosure
+_Fraser Scott 20150223_
+
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=4&m=5dfe19d542adc9cefa6cca05fa47aba89370215d
+
+> You've invented a new Information Disclosure attack
+
+# Card 5 - 5 of Spoofing
+_Fraser Scott 20150223_
+
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=5&m=91152a2df9276b91a8aba48feb314b21a30acb34
+
+> An attacker can confuse a client because there are too many ways to identify a server
+
