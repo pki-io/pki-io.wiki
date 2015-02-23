@@ -87,3 +87,10 @@ Possible mitigations:
 
 * Use cryptography to prevent tampering of channels and ensure that trust is bootstrapped appropriately
 * Derive ID from keys pairs so that the two are inherently linked. 
+
+# Card 6 - 10 of Elevation of Privilege
+_Fraser Scott 20150223_
+
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=6&m=d504903fb1c718eb2bf12f50dbd841885bb4f480
+
+> There's no reasonable way for a caller to figure out what security assumptions you make
