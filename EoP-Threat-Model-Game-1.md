@@ -101,3 +101,14 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=6&m=d504903fb1c718e
 * Failure to protect admin process (e.g. compromised workstation)
 * Failure to protect pairing keys in transit and at rest
 * Failure to verify downloaded files
+
+# Card 7 - 7 of Tampering
+_Fraser Scott 20150224_
+
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=7&m=25824410920fc92480c013737f610256340419a8
+
+> An attacker can bypass permissions because you don't make names canonical before checking permissions
+
+## Threats
+
+*
