@@ -111,4 +111,7 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=7&m=25824410920fc92
 
 ## Threats
 
-*
+Can't think of anything specific yet, but more generally
+
+* Reading and writing of sensitive files
+* API authorization
