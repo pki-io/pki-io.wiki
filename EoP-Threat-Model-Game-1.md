@@ -123,4 +123,4 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=8&m=0a822191255cf54
 
 > Your system ships with a default admin password, and doesn't force a change
 
-## Threat
+No it doesn't ;p
