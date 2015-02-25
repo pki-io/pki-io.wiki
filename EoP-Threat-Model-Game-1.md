@@ -115,3 +115,12 @@ Can't think of anything specific yet, but more generally
 
 * Reading and writing of sensitive files
 * API authorization
+
+# Card 8 - King of Spoofing
+_Fraser Scott 20150225_
+
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=8&m=0a822191255cf540d2fa1d9a18c5b37d9e291b8a
+
+> Your system ships with a default admin password, and doesn't force a change
+
+## Threat
