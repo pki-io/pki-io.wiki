@@ -124,3 +124,16 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=8&m=0a822191255cf54
 > Your system ships with a default admin password, and doesn't force a change
 
 No it doesn't ;p
+
+# Card 9 - 5 of Denial of Service
+_Fraser Scott 20150301_
+
+> An attacker can make a client unavailable or unusable without ever authenticating but the problem goes away when the attacker stops
+
+## Threats
+
+Not directly related to this card, but as a general approach an attacker could flood with a large number of registration or csr documents and DoS the admin process. Possible mitigations
+
+* Rate limit per client by ID or IP. 
+* Admin handle X of each type of document per run. Thus a flood of registrations would only DoS other registrations, but CA revokes would remain unaffected.
+* System must allow quick and easy recovery once DoS has been stopped. Eg. if there are a large number of messages, it should be possible to delete them all and allow the system to recover without any loss. Any legitimate messages should be automatically resent.
