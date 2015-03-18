@@ -271,7 +271,7 @@ And pushes
     To /data/git/test-org/
        f9228a6..4545c79  master -> master
 
-## Alice does something interesting
+# Alice does something interesting
 
 Gets the changes
 
@@ -310,7 +310,7 @@ Alice shares the changes
     Counting objects: 35, done.
        4545c79..5f7f99c  master -> master
 
-### Bob can continue where Alice left off
+# Bob does something interesting
 
 Get the changes
 
@@ -364,7 +364,7 @@ Shares the changes
     ...
     5f7f99c..0d2f98a  master -> master
 
-### Alice can then take over again
+# Alice finishes up
 
 Gets the changes
 
