@@ -1,120 +1,146 @@
-alice@precise64:~$ cd /data/git
-alice@precise64:/data/git$ mkdir test-org
-alice@precise64:/data/git$ chown -R alice:git test-org
-alice@precise64:/data/git$ chmod -R g+s test-org
-alice@precise64:/data/git$ cd test-org
-alice@precise64:/data/git/test-org$ git --bare init
-Initialized empty Git repository in /data/git/test-org/
+# Overview
 
 
+# Initialize the shared git repo
 
-alice@precise64:/data/git/test-org$ cd
-alice@precise64:~$ pki.io init test-org
-Creating Admin entity
-Generating admin keys
-Creating Org entity
-Generating Org keys
-Saving local admin
-Saving public admin
-Creating org index
-Saving org public entity to home
-alice@precise64:~$ cd test-org
-alice@precise64:~/test-org$ git init
-Initialized empty Git repository in /home/alice/test-org/.git/
-alice@precise64:~/test-org$ git remote add origin file:///data/git/test-org/
+    alice@precise64:~$ cd /data/git
+    alice@precise64:/data/git$ mkdir test-org
+    alice@precise64:/data/git$ chown -R alice:git test-org
+    alice@precise64:/data/git$ chmod -R g+s test-org
+    alice@precise64:/data/git$ cd test-org
+    alice@precise64:/data/git/test-org$ git --bare init
+    Initialized empty Git repository in /data/git/test-org/
 
-alice@precise64:~/test-org$ tree
-.
-|-- api
-|   `-- v0
-|       |-- 0148dafacac60901bcfa22b0edf78e45
-|       |   `-- private
-|       |       |-- 0148dafacac60901bcfa22b0edf78e45
-|       |       `-- cbf2c26dd189a8a14c21de61f34de526
-|       `-- 362e29729c7880e93d709dde37e7502e
-|           `-- public
-|               `-- 362e29729c7880e93d709dde37e7502e
-`-- org.conf
+# Initialize the pki.io Org
 
-6 directories, 4 files
+    alice@precise64:/data/git/test-org$ cd
+    alice@precise64:~$ pki.io init test-org
+    Creating Admin entity
+    Generating admin keys
+    Creating Org entity
+    Generating Org keys
+    Saving local admin
+    Saving public admin
+    Creating org index
+    Saving org public entity to home
+    alice@precise64:~$ cd test-org
 
-alice@precise64:~/test-org$ cat org.conf
-name = "test-org"
-id = "0148dafacac60901bcfa22b0edf78e45"
-index = "cbf2c26dd189a8a14c21de61f34de526"
+# Initialize local git
 
-alice@precise64:~/test-org$ git add .
-alice@precise64:~/test-org$ git commit -am 'first commit'
-[master (root-commit) e56a672] first commit
- 4 files changed, 6 insertions(+)
- create mode 100644 api/v0/0148dafacac60901bcfa22b0edf78e45/private/0148dafacac60901bcfa22b0edf78e45
- create mode 100644 api/v0/0148dafacac60901bcfa22b0edf78e45/private/cbf2c26dd189a8a14c21de61f34de526
- create mode 100644 api/v0/362e29729c7880e93d709dde37e7502e/public/362e29729c7880e93d709dde37e7502e
- create mode 100644 org.conf
+    alice@precise64:~/test-org$ git init
+    Initialized empty Git repository in /home/alice/test-org/.git/
+    alice@precise64:~/test-org$ git remote add origin file:///data/git/test-org/
 
-alice@precise64:~/test-org$ git push origin master
-Counting objects: 12, done.
-Delta compression using up to 2 threads.
-Compressing objects: 100% (9/9), done.
-Writing objects: 100% (12/12), 3.49 KiB, done.
-Total 12 (delta 0), reused 0 (delta 0)
-Unpacking objects: 100% (12/12), done.
-To file:///data/git/test-org/
- * [new branch]      master -> master
+Let's take a look at what we've got so far...
 
-alice@precise64:~/test-org$ pki.io pairing-key new --tags web
-Loading admin app
-Loading admin entity
-Loading org entity
-Creating the key
-Pairing ID: 16774d35ba1bb843d4fc10af8d17d023
-Pairing key: c49b7b05fbfe597a48f99109f86262a5
-Saving key to index
-alice@precise64:~/test-org$ pki.io ca new web-ca --tags web
-Loading admin app
-Loading admin entity
-Loading org entity
-Saving CA
-Updating index
+    alice@precise64:~/test-org$ tree
+    .
+    |-- api
+    |   `-- v0
+    |       |-- 0148dafacac60901bcfa22b0edf78e45
+    |       |   `-- private
+    |       |       |-- 0148dafacac60901bcfa22b0edf78e45
+    |       |       `-- cbf2c26dd189a8a14c21de61f34de526
+    |       `-- 362e29729c7880e93d709dde37e7502e
+    |           `-- public
+    |               `-- 362e29729c7880e93d709dde37e7502e
+    `-- org.conf
 
-alice@precise64:~/test-org$ git add .
-alice@precise64:~/test-org$ git commit -m 'web pairing key and ca'
-[master 66c5ce7] web pairing key and ca
- 2 files changed, 2 insertions(+), 1 deletion(-)
- create mode 100644 api/v0/0148dafacac60901bcfa22b0edf78e45/private/113036365040189421093472070122636709641
- rewrite api/v0/0148dafacac60901bcfa22b0edf78e45/private/cbf2c26dd189a8a14c21de61f34de526 (82%)
-alice@precise64:~/test-org$ git push origin master
-Counting objects: 14, done.
-Delta compression using up to 2 threads.
-Compressing objects: 100% (6/6), done.
-Writing objects: 100% (8/8), 3.25 KiB, done.
-Total 8 (delta 0), reused 0 (delta 0)
-Unpacking objects: 100% (8/8), done.
-To file:///data/git/test-org/
-   e56a672..66c5ce7  master -> master
+    6 directories, 4 files
 
-alice@precise64:~/test-org$ pki.io admin invite bob
-Loading admin app
-Loading admin entity
-Loading org entity
-Invite ID: 52a3758d43daec04b9f404f15d8d21b8
-Invite key: c868390c3cc04f4f9d57ad904cccce11
-Creating the key
-Saving key to index
-alice@precise64:~/test-org$ git add .
-alice@precise64:~/test-org$ git commit -m 'inviting bob'
-[master 8d48bd1] inviting bob
- 1 file changed, 1 insertion(+), 1 deletion(-)
- rewrite api/v0/0148dafacac60901bcfa22b0edf78e45/private/cbf2c26dd189a8a14c21de61f34de526 (85%)
-alice@precise64:~/test-org$ git push origin master
-Counting objects: 13, done.
-Delta compression using up to 2 threads.
-Compressing objects: 100% (5/5), done.
-Writing objects: 100% (7/7), 1.58 KiB, done.
-Total 7 (delta 1), reused 0 (delta 0)
-Unpacking objects: 100% (7/7), done.
-To file:///data/git/test-org/
-   66c5ce7..8d48bd1  master -> master
+    alice@precise64:~/test-org$ cat org.conf
+    name = "test-org"
+    id = "0148dafacac60901bcfa22b0edf78e45"
+    index = "cbf2c26dd189a8a14c21de61f34de526"
+
+# Commit the new files
+
+    alice@precise64:~/test-org$ git add .
+    alice@precise64:~/test-org$ git commit -am 'first commit'
+    [master (root-commit) e56a672] first commit
+     4 files changed, 6 insertions(+)
+     create mode 100644 api/v0/0148dafacac60901bcfa22b0edf78e45/private/0148dafacac60901bcfa22b0edf78e45
+     create mode 100644 api/v0/0148dafacac60901bcfa22b0edf78e45/private/cbf2c26dd189a8a14c21de61f34de526
+     create mode 100644 api/v0/362e29729c7880e93d709dde37e7502e/public/362e29729c7880e93d709dde37e7502e
+     create mode 100644 org.conf
+
+# And push to the central repo
+
+    alice@precise64:~/test-org$ git push origin master
+    Counting objects: 12, done.
+    Delta compression using up to 2 threads.
+    Compressing objects: 100% (9/9), done.
+    Writing objects: 100% (12/12), 3.49 KiB, done.
+    Total 12 (delta 0), reused 0 (delta 0)
+    Unpacking objects: 100% (12/12), done.
+    To file:///data/git/test-org/
+     * [new branch]      master -> master
+
+# Create a pairing key and CA
+
+First the pairing key
+
+    alice@precise64:~/test-org$ pki.io pairing-key new --tags web
+    Loading admin app
+    Loading admin entity
+    Loading org entity
+    Creating the key
+    Pairing ID: 16774d35ba1bb843d4fc10af8d17d023
+    Pairing key: c49b7b05fbfe597a48f99109f86262a5
+    Saving key to index
+
+Now the CA
+
+    alice@precise64:~/test-org$ pki.io ca new web-ca --tags web
+    Loading admin app
+    Loading admin entity
+    Loading org entity
+    Saving CA
+    Updating index
+
+# Commit the pairing key and CA
+
+    alice@precise64:~/test-org$ git add .
+    alice@precise64:~/test-org$ git commit -m 'web pairing key and ca'
+    [master 66c5ce7] web pairing key and ca
+     2 files changed, 2 insertions(+), 1 deletion(-)
+     create mode 100644 api/v0/0148dafacac60901bcfa22b0edf78e45/private/113036365040189421093472070122636709641
+     rewrite api/v0/0148dafacac60901bcfa22b0edf78e45/private/cbf2c26dd189a8a14c21de61f34de526 (82%)
+
+# Push to shared repo
+
+    alice@precise64:~/test-org$ git push origin master
+    Counting objects: 14, done.
+    Delta compression using up to 2 threads.
+    ...
+       e56a672..66c5ce7  master -> master
+
+# Create an invite for Bob
+
+    alice@precise64:~/test-org$ pki.io admin invite bob
+    Loading admin app
+    Loading admin entity
+    Loading org entity
+    Invite ID: 52a3758d43daec04b9f404f15d8d21b8
+    Invite key: c868390c3cc04f4f9d57ad904cccce11
+    Creating the key
+    Saving key to index
+
+And commit the files
+
+    alice@precise64:~/test-org$ git add .
+    alice@precise64:~/test-org$ git commit -m 'inviting bob'
+    [master 8d48bd1] inviting bob
+     1 file changed, 1 insertion(+), 1 deletion(-)
+     rewrite api/v0/0148dafacac60901bcfa22b0edf78e45/private/cbf2c26dd189a8a14c21de61f34de526 (85%)
+
+Push to the shared repo
+
+    alice@precise64:~/test-org$ git push origin master
+    Counting objects: 13, done.
+    ...
+       66c5ce7..8d48bd1  master -> master
+
 
 bob@precise64:~$ git clone /data/git/test-org/
 Cloning into 'test-org'...
