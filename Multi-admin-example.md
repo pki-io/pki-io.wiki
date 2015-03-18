@@ -271,7 +271,7 @@ And pushes
     To /data/git/test-org/
        f9228a6..4545c79  master -> master
 
-### Alice does something interesting
+## Alice does something interesting
 
 Gets the changes
 
