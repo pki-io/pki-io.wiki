@@ -1,7 +1,8 @@
 # Overview
 
+# Setting up the Org
 
-# Initialize the shared git repo
+## Initialize the shared git repo
 
     alice@precise64:~$ cd /data/git
     alice@precise64:/data/git$ mkdir test-org
@@ -11,7 +12,7 @@
     alice@precise64:/data/git/test-org$ git --bare init
     Initialized empty Git repository in /data/git/test-org/
 
-# Initialize the pki.io Org
+## Initialize the pki.io Org
 
     alice@precise64:/data/git/test-org$ cd
     alice@precise64:~$ pki.io init test-org
@@ -25,7 +26,7 @@
     Saving org public entity to home
     alice@precise64:~$ cd test-org
 
-# Initialize local git
+## Initialize local git
 
     alice@precise64:~/test-org$ git init
     Initialized empty Git repository in /home/alice/test-org/.git/
@@ -53,7 +54,7 @@ Let's take a look at what we've got so far...
     id = "0148dafacac60901bcfa22b0edf78e45"
     index = "cbf2c26dd189a8a14c21de61f34de526"
 
-# Commit the new files
+## Commit the new files
 
     alice@precise64:~/test-org$ git add .
     alice@precise64:~/test-org$ git commit -am 'first commit'
@@ -64,7 +65,7 @@ Let's take a look at what we've got so far...
      create mode 100644 api/v0/362e29729c7880e93d709dde37e7502e/public/362e29729c7880e93d709dde37e7502e
      create mode 100644 org.conf
 
-# And push to the central repo
+## And push to the central repo
 
     alice@precise64:~/test-org$ git push origin master
     Counting objects: 12, done.
@@ -76,7 +77,7 @@ Let's take a look at what we've got so far...
     To file:///data/git/test-org/
      * [new branch]      master -> master
 
-# Create a pairing key and CA
+## Create a pairing key and CA
 
 First the pairing key
 
@@ -98,7 +99,7 @@ Now the CA
     Saving CA
     Updating index
 
-# Commit the pairing key and CA
+## Commit the pairing key and CA
 
     alice@precise64:~/test-org$ git add .
     alice@precise64:~/test-org$ git commit -m 'web pairing key and ca'
@@ -107,7 +108,7 @@ Now the CA
      create mode 100644 api/v0/0148dafacac60901bcfa22b0edf78e45/private/113036365040189421093472070122636709641
      rewrite api/v0/0148dafacac60901bcfa22b0edf78e45/private/cbf2c26dd189a8a14c21de61f34de526 (82%)
 
-# Push to shared repo
+## Push to shared repo
 
     alice@precise64:~/test-org$ git push origin master
     Counting objects: 14, done.
@@ -115,7 +116,9 @@ Now the CA
     ...
        e56a672..66c5ce7  master -> master
 
-# Create an invite for Bob
+# Inviting Bob
+
+## Create an invite for Bob
 
     alice@precise64:~/test-org$ pki.io admin invite bob
     Loading admin app
