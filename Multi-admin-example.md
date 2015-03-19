@@ -2,7 +2,7 @@
 
 Inviting an admin is a 4 step process
 
-1. Alice creates and invite for Bob
+1. Alice creates an invite for Bob
 2. Bob creates his admin entity and secures it using the invite key
 3. Alice verifies Bob's entity and encrypts the Org for Bob's entity, and the Org's public keys using the invite key
 4. Bob verifies and decrypts the Org's public keys and can now use the Org
