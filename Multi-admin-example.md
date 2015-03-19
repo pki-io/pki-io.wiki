@@ -1,5 +1,12 @@
 # Overview
 
+In summary, the commands run are
+
+    alice@precise64:~/test-org$ pki.io admin invite bob
+    bob@precise64:~/test-org$ pki.io admin new bob --invite-id 52a3758d43daec04b9f404f15d8d21b8 --invite-key c868390c3cc04f4f9d57ad904cccce11
+    alice@precise64:~/test-org$ pki.io admin run
+    bob@precise64:~/test-org$ pki.io admin complete bob --invite-id 52a3758d43daec04b9f404f15d8d21b8 --invite-key c868390c3cc04f4f9d57ad904cccce11
+
 # Setting up the Org
 
 ### Initialize the shared git repo
