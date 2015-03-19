@@ -129,7 +129,7 @@ Now the CA
     Creating the key
     Saving key to index
 
-And commit the files
+### And commit the files
 
     alice@precise64:~/test-org$ git add .
     alice@precise64:~/test-org$ git commit -m 'inviting bob'
@@ -137,7 +137,7 @@ And commit the files
      1 file changed, 1 insertion(+), 1 deletion(-)
      rewrite api/v0/0148dafacac60901bcfa22b0edf78e45/private/cbf2c26dd189a8a14c21de61f34de526 (85%)
 
-Push to the shared repo
+### Push to the shared repo
 
     alice@precise64:~/test-org$ git push origin master
     Counting objects: 13, done.
@@ -216,7 +216,7 @@ First she gets the changes
      create mode 100644 api/v0/0148dafacac60901bcfa22b0edf78e45/incoming/invite/550a0410-f35f-3ed1-efb3-fb9374acc4af
      create mode 100644 api/v0/5fd70847aa5c5355b4f670aa2fa1a441/public/5fd70847aa5c5355b4f670aa2fa1a441
 
-Then processes any outstanding invites
+###  Processes any outstanding invites
 
     alice@precise64:~/test-org$ pki.io admin run
     Loading admin app
@@ -228,7 +228,7 @@ Then processes any outstanding invites
     Verifying and decrypting admin invite
     Found 0 invites to process
 
-And commits the changes
+### Commits the changes
 
     alice@precise64:~/test-org$ git add -A .
     alice@precise64:~/test-org$ git commit -m 'processing admin bob'
@@ -273,13 +273,13 @@ And pushes
 
 # Alice does something interesting
 
-Gets the changes
+### Gets the changes
 
     alice@precise64:~/test-org$ git pull origin master
     ...
      delete mode 100644 api/v0/5fd70847aa5c5355b4f670aa2fa1a441/incoming/invite/550a055f-08fd-312a-8a1b-d806d0f041a0
 
-Alice creates a new node
+### Alice creates a new node
 
     alice@precise64:~/test-org$ pki.io node new server1 --pairing-id 16774d35ba1bb843d4fc10af8d17d023 --pairing-key c49b7b05fbfe597a48f99109f86262a5
     Loading admin app
@@ -300,7 +300,7 @@ Alice creates a new node
     ...
     Saving node index
 
-Alice shares the changes
+### Alice shares the changes
 
     alice@precise64:~/test-org$ git add .
     alice@precise64:~/test-org$ git commit -m 'adding server1'
@@ -312,13 +312,13 @@ Alice shares the changes
 
 # Bob does something interesting
 
-Get the changes
+### Get the changes
 
     bob@precise64:~/test-org$ git pull origin master
     remote: Counting objects: 35, done.
     ...
 
-Processes Org jobs
+### Processes Org jobs
 
     bob@precise64:~/test-org$ pki.io org run
     Loading admin app
@@ -340,7 +340,7 @@ Processes Org jobs
     Pushing certificate to node
     Found 0 nodes to register
 
-Processes node jobs
+### Processes node jobs
 
     bob@precise64:~/test-org$ pki.io node run --name server1
     Loading admin app
@@ -353,7 +353,7 @@ Processes node jobs
     Found 0 certs to process
     Saving node index
 
-Shares the changes
+### Shares the changes
 
     bob@precise64:~/test-org$ git add -A .
     bob@precise64:~/test-org$ git commit -m 'processing server1'
@@ -366,13 +366,13 @@ Shares the changes
 
 # Alice finishes up
 
-Gets the changes
+### Gets the changes
 
     alice@precise64:~/test-org$ git pull origin master
     ...
      * branch            master     -> FETCH_HEAD
 
-Alice looks at the node Bob processed
+### Alice looks at the node Bob processed
 
     alice@precise64:~/test-org$ pki.io node show --name server1
     Loading admin app
@@ -397,7 +397,7 @@ Alice looks at the node Bob processed
     Certificate tags:
     map[web:[a0a37756eafcb513b71d38f4846f3a56]]
 
-And exports the certificates
+### And exports the certificates
 
     alice@precise64:~/test-org$ pki.io node cert --name server1 --tags web --export server1.tar.gz
     Loading admin app
@@ -408,7 +408,7 @@ And exports the certificates
     Getting certs for tag: web
     Exporting
 
-Finally, Alice takes a look at the export
+### Finally, Alice takes a look at the export
 
     alice@precise64:~/test-org$ tar -ztvf server1.tar.gz
     -rw-r--r-- 0/0             579 2015-03-18 23:21 server1-cert.pem
