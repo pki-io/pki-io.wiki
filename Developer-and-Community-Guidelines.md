@@ -29,3 +29,4 @@
 3. Make changes
 4. Push branch
 5. Create Pull Request
+6. Optionally create a new topic on mailing list to discuss PR
