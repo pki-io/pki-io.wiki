@@ -20,6 +20,7 @@
 * Coveralls.io used as a guideline (changes shouldn't make coverage significantly worse)
 * PRs used for code review
 * Optional use of reviewable.io for code review
+* Named return variables for more than VAR, error
 
 # Contributing
 
