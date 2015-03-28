@@ -147,3 +147,14 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=10&m=af67736d8fd6dd
 
 > An attacker can edit logs and there's no way to tell (perhaps because there's no heartbeat option for the logging system)
 
+## Threat
+
+The two main logs that are of interest are on the API system and the admin system. Being able to edit the admin logs would imply compromising the admin system, which should be relatively difficult as that only makes outbound connections, so would require some sort RCE via document parsing. More likely would be compromising the API system, which does accept inbound connections. If a reverse proxy is being used, perhaps a vulnerability in the web server could allow access as the web server user. 
+
+### Possible mitigations
+
+* Authenticating log entries using rolling hash, signature + counter, heartbeats etc
+* Services should run as their own users (e.g. web server and API service should be different)
+* Restricted permissions on log files
+* Using append-only filesystem attributes
+* Centralised logging / archiving
