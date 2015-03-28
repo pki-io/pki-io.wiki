@@ -128,6 +128,8 @@ No it doesn't ;p
 # Card 9 - 5 of Denial of Service
 _Fraser Scott 20150301_
 
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=9&m=56616dd00c1847985ca4ef8692010293259970b5
+
 > An attacker can make a client unavailable or unusable without ever authenticating but the problem goes away when the attacker stops
 
 ## Threats
