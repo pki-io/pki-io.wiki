@@ -5,6 +5,7 @@
 
 # Release 1
 * Announcement
+* Link to Getting Started
 * Notification list
 * Link to roadmap doc
 
