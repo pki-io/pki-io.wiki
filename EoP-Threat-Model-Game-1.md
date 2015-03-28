@@ -139,3 +139,11 @@ Not directly related to this card, but as a general approach an attacker could f
 * Rate limit per client by ID or IP. 
 * Admin handle X of each type of document per run. Thus a flood of registrations would only DoS other registrations, but CA revokes would remain unaffected.
 * System must allow quick and easy recovery once DoS has been stopped. Eg. if there are a large number of messages, it should be possible to delete them all and allow the system to recover without any loss. Any legitimate messages should be automatically resent.
+
+# Card 10 - Jack of Repudiation
+_Fraser Scott 20150328_
+
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=10&m=af67736d8fd6dd35f0b979cddc34e42d3826ff20
+
+> An attacker can edit logs and there's no way to tell (perhaps because there's no heartbeat option for the logging system)
+
