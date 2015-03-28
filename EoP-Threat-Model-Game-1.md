@@ -158,3 +158,14 @@ The two main logs that are of interest are on the API system and the admin syste
 * Restricted permissions on log files
 * Using append-only filesystem attributes
 * Centralised logging / archiving
+
+# Card 11 - 10 of Denial of Service
+_Fraser Scott 20150328_
+
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=11&m=dda0700ef6d729ff5d7cec6b328b29991dead511
+
+> An attacker can make a service unavailable or unusable without ever authenticating and the problem persists after the attacker goes away.
+
+# Threat
+
+This sounds like a fairly classic memory corruption or logic DoS that causing a process to crash and exit or completely hang. For the API service would by exploiting any bug that causes a panic, or a DoS in a reverse proxy if used. For the admin process this would have to cause a panic during or after document parsing. 
