@@ -54,7 +54,7 @@
 # Docs
 * Further guides
 
-# Community
+# Community and support
 * Link to source code
 * Link to mailing list
 * Email and twitter contact
