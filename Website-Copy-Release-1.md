@@ -24,7 +24,8 @@
 * Further guides
 
 # Security
-* Summary
+
+## Summary
  * Admins are trusted
  * API service for availability
  * Encrypt-then-MAC used for all secured data
@@ -36,8 +37,9 @@
  * Secure PRNG
  * 128 bit random shared keys
 
-* Disclosure policy
-* Threat modelling
+### Disclosure policy
+
+### Threat modelling
 
     // ThreatSpec TMv0.1 for AESEncrypt
     // Mitigates cryptography against weak cipher with strong encryption cipher in CBC mode
@@ -50,7 +52,7 @@
     ...
     }
 
-* Links to further docs
+### Links to further docs
 
 # Community
 * Link to source code
