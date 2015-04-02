@@ -38,6 +38,18 @@
 
 * Disclosure policy
 * Threat modelling
+
+    // ThreatSpec TMv0.1 for AESEncrypt
+    // Mitigates cryptography against weak cipher with strong encryption cipher in CBC mode
+    // Mitigates cryptography against weak cipher with sufficient key size
+    // Mitigates cryptography against failure to use a random IV in CBC mode with generated random IV
+
+    // AESEncrypt is an opinionated helper function that implements 256 bit AES in CBC mode.
+    // It creates a random 128 bit IV which is returned along with the ciphertext.
+    func AESEncrypt(plaintext, key []byte) (ciphertext []byte, iv []byte, err error) {
+    ...
+    }
+
 * Links to further docs
 
 # Community
