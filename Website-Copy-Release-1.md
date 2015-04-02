@@ -25,15 +25,15 @@
 
 # Security
 * Summary
-..* Admins are trusted
-..* API service for availability
-..* Encrypt-then-MAC used for all data
-..* Group encryption with random AES key encrypted with each admin public key
-..* NIST P-256 ECIES and ECDSA by default, 2048 bit RSA alternative
-..* AES 256 for symmetric
-..* SHA-256 used for hashing where required
-..* PBKDF2 used for key expansion
-..* Secure PRNG
+  * Admins are trusted
+  * API service for availability
+  * Encrypt-then-MAC used for all data
+  * Group encryption with random AES key encrypted with each admin public key
+  * NIST P-256 ECIES and ECDSA by default, 2048 bit RSA alternative
+  * AES 256 for symmetric
+  * SHA-256 used for hashing where required
+  * PBKDF2 used for key expansion
+  * Secure PRNG
 
 * Disclosure policy
 * Threat modelling
