@@ -25,7 +25,7 @@
 
 # Security
 * Summary
-  * Admins are trusted
+ * Admins are trusted
   * API service for availability
   * Encrypt-then-MAC used for all data
   * Group encryption with random AES key encrypted with each admin public key
