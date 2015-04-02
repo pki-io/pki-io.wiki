@@ -34,6 +34,7 @@
  * SHA-256 used for hashing where required
  * PBKDF2 used for key expansion
  * Secure PRNG
+ * 128 bit random shared keys
 
 * Disclosure policy
 * Threat modelling
