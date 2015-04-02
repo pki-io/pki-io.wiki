@@ -20,9 +20,6 @@
 * Stand alone cert
 * Node over ssh
 
-# Docs
-* Further guides
-
 # Security
 
 ## Summary
@@ -53,6 +50,9 @@
     }
 
 ### Links to further docs
+
+# Docs
+* Further guides
 
 # Community
 * Link to source code
