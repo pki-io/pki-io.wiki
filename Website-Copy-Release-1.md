@@ -27,7 +27,7 @@
 * Summary
  * Admins are trusted
  * API service for availability
- * Encrypt-then-MAC used for all data
+ * Encrypt-then-MAC used for all secured data
  * Group encryption with random AES key encrypted with each admin public key
  * NIST P-256 ECIES and ECDSA by default, 2048 bit RSA alternative
  * AES 256 for symmetric
