@@ -1,24 +1,25 @@
 # Intro
-* Title
-* Tag line
-* Aim
+## Title
+## Tag line
+## Aim
 
 # Release 1
-* Announcement
-* Link to Getting Started
-* Notification list
-* Link to roadmap doc
+## Announcement
+## Link to Getting Started
+## Notification list
+## Link to roadmap doc
 
 # Benefits
-* Easy
-* Secure
-* Scalable
+
+## Easy
+## Secure
+## Scalable
 
 # Getting started
-* Install pki.io
-* Create an org
-* Stand alone cert
-* Node over ssh
+## Install pki.io
+## Create an org
+## Stand alone cert
+## Node over ssh
 
 # Security
 
@@ -52,14 +53,14 @@
 ### Links to further docs
 
 # Docs
-* Further guides
+## Further guides
 
 # Community and support
-* Link to source code
-* Link to mailing list
-* Email and twitter contact
+## Link to source code
+## Link to mailing list
+## Email and twitter contact
 
 # Footer
-* General contact
-* Security contact
-* Privacy
+## General contact
+## Security contact
+## Privacy
