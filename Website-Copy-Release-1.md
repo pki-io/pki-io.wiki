@@ -1,21 +1,47 @@
 # Intro
-## Title
-## Tag line
-## Aim
+* Title
+* Tag line
+* Aim
+
+Welcome to pki.io, scalable and open source X.509 certificate management.
+Our aim: Help make network encryption the norm.
 
 # Release 1
 ## Announcement
-## Link to Getting Started
+We are excited to announce the first alpha release of pki.io. Although there is still a lot of work to do before version 1.0, this release ...
+
+* Link to Getting Started
+
 ## Notification list
+
+If you'd like to be kept up to date...
+
 ## Link to roadmap doc
+
+For the full roadmap to Version 1.0, see ...
 
 # Benefits
 
 ## Easy
+
+pki.io is designed to easy to use thanks to sensible defaults, minimal configuration options and an intuitive command line interface.
+
+    $ pki.io ....
+
 ## Secure
+
+pki.io is designed to be secure, using existing trust relationships and
+
+
+
 ## Scalable
 
+pki.io is designed to scale from 1 server to thousands, from 1 admin to enterprises.
+
+   $ for i in {1..100}; do pki.io node new web-$i --invite-id xxx --invite-key yyy; done
+
 # Getting started
+
 ## Install pki.io
 ## Create an org
 ## Stand alone cert
