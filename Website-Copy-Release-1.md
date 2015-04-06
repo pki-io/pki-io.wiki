@@ -58,7 +58,8 @@ pki.io is designed to scale from 1 server to thousands, from 1 admin to enterpri
 
 ## Summary
  * Admins are trusted
- * API service for availability
+ * Re-use existing trusted platforms and relationships
+ * API service for availability only
  * Encrypt-then-MAC used for all secured data
  * Group encryption with random AES key encrypted with each admin public key
  * NIST P-256 ECIES and ECDSA by default, 2048 bit RSA alternative
@@ -93,9 +94,9 @@ Report https://github.com/pki-io/docs/wiki/ThreatSpec-TMv0.1
 ## Further guides
 
 # Community and support
-## Link to source code
-## Link to mailing list
-## Email and twitter contact
+* Link to source code https://github.com/pki-io
+* Link to mailing list https://groups.google.com/forum/#!forum/pki_io
+* Email and twitter contact hello@pki.io @pki_io
 
 # Footer
 
