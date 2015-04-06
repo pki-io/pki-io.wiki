@@ -26,19 +26,26 @@ For the full roadmap to Version 1.0, see ...
 
 pki.io is designed to easy to use thanks to sensible defaults, minimal configuration options and an intuitive command line interface.
 
-    $ pki.io ....
+    $ ./pki.io help ca
+    Manages Certificate Authorities
+
+    Usage:
+        pki.io ca [--help]
+        pki.io ca new <name> --tags <tags> [--ca-expiry <days>] [--cert-expiry <days>] [--dn-l <locality>] [--dn-st <state>] [--dn-o <org>] [--dn-ou <orgUnit>] [--dn-c <country>] [--dn-street <street>] [--dn-postal <postalCode>]
+        pki.io ca list
+        pki.io ca delete <name> --confirm-delete=<reason>
 
 ## Secure
 
-pki.io is designed to be secure, using existing trust relationships and
+pki.io is designed to be secure, using existing trust relationships and standard crypto primitives.
 
-
+    $ pki.io pairing-key new --tags web,database
 
 ## Scalable
 
 pki.io is designed to scale from 1 server to thousands, from 1 admin to enterprises.
 
-   $ for i in {1..100}; do pki.io node new web-$i --invite-id xxx --invite-key yyy; done
+    $ pki.io node cert --name web01 --tags web --export - | ssh web01 'tar zxvf - -C /opt/pki.io'
 
 # Getting started
 
