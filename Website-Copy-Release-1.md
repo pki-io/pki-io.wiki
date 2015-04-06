@@ -72,6 +72,8 @@ pki.io is designed to scale from 1 server to thousands, from 1 admin to enterpri
 
 ### Threat modelling
 
+STRIDE and Elevation of Privilege for high level component-based modelling. Code-level specification using ThreatSpec.
+
     // ThreatSpec TMv0.1 for AESEncrypt
     // Mitigates cryptography against weak cipher with strong encryption cipher in CBC mode
     // Mitigates cryptography against weak cipher with sufficient key size
@@ -82,6 +84,8 @@ pki.io is designed to scale from 1 server to thousands, from 1 admin to enterpri
     func AESEncrypt(plaintext, key []byte) (ciphertext []byte, iv []byte, err error) {
     ...
     }
+
+Report https://github.com/pki-io/docs/wiki/ThreatSpec-TMv0.1
 
 ### Links to further docs
 
