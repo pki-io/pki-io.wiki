@@ -71,20 +71,20 @@ pki.io is designed to scale from 1 server to thousands, from 1 admin to enterpri
 
 Create a CA
 
-$ pki.io ca new web-root --tags web --dn-o pki.io --dn-ou webops
-Loading admin app
-Loading admin entity
-Loading org entity
-Saving CA
-Updating index
+    $ pki.io ca new web-root --tags web --dn-o pki.io --dn-ou webops
+    Loading admin app
+    Loading admin entity
+    Loading org entity
+    Saving CA
+    Updating index
 
 Create a standalone certificate
 
-$ pki.io cert new test-web-1 --export test1.tar.gz --expiry 60 --ca web-root --dn-o pki.io --dn-ou web-test
-Loading admin app
-Loading admin entity
-Loading org entity
-Export to 'test1.tar.gz'
+    $ pki.io cert new test-web-1 --export test1.tar.gz --expiry 60 --ca web-root --dn-o pki.io --dn-ou web-test
+    Loading admin app
+    Loading admin entity
+    Loading org entity
+    Export to 'test1.tar.gz'
 
 See what files we've got
 
@@ -125,63 +125,62 @@ Create a node
     Encrypting node for org
     Pushing container to org
     Switching to node context
-Creating node index
-Creating node config
-Creating CSRs
-Generating CSRs
-...
+    Creating node index
+    Creating node config
+    Creating CSRs
+    Generating CSRs
+    ...
 
 Process any new nodes
 
-$ pki.io org run
-Loading admin app
-Loading admin entity
-Loading org entity
-Registering nodes
-Found 1 nodes to register
-Reading pairing key: 70ddaa68f47de74fe04f308ada6c8db1
-Verifying and decrypting node registration
-Adding node to index
-Encrypting and signing node for Org
-Looking for CAs for tag web
-Found CA 113162238499713286037804545916553267629
-Getting CSR for node
-Setting CSR name from node
-Getting CA
-Creating certificate
-Tagging cert
-Signing cert
-Pushing certificate to node
-Found 0 nodes to register
+    $ pki.io org run
+    Loading admin app
+    Loading admin entity
+    Loading org entity
+    Registering nodes
+    Found 1 nodes to register
+    Reading pairing key: 70ddaa68f47de74fe04f308ada6c8db1
+    Verifying and decrypting node registration
+    Adding node to index
+    Encrypting and signing node for Org
+    Looking for CAs for tag web
+    Found CA 113162238499713286037804545916553267629
+    Getting CSR for node
+    Setting CSR name from node
+    Getting CA
+    Creating certificate
+    Tagging cert
+    Signing cert
+    Pushing certificate to node
+    Found 0 nodes to register
 
 Get any new certs for node
 
-$ pki.io node run --name web01
-Loading admin app
-Loading admin entity
-Loading org entity
-Loading node app
-Loading node index
-Processing certs
-Found 1 certs to process
-Found 0 certs to process
-Saving node index
+    $ pki.io node run --name web01
+    Loading admin app
+    Loading admin entity
+    Loading org entity
+    Loading node app
+    Loading node index
+    Processing certs
+    Found 1 certs to process
+    Found 0 certs to process
+    Saving node index
 
 Take a look a look
 
-$ pki.io node cert --name web01 --tags web --export - | tar -zxOf - web01-cert.pem | openssl x509 -noout -subject -issuer -startdate -enddate
-Loading admin app
-Loading admin entity
-Loading org entity
-Loading node app
-Loading node index
-Getting certs for tag: web
-Exporting
-subject= /O=pki.io/OU=webops/CN=web01
-issuer= /O=pki.io/OU=webops/CN=web-root
-notBefore=Apr  6 08:20:48 2015 GMT
-notAfter=Jul  5 08:20:48 2015 GMT
-
+    $ pki.io node cert --name web01 --tags web --export - | tar -zxOf - web01-cert.pem | openssl x509 -noout -subject -issuer -startdate -enddate
+    Loading admin app
+    Loading admin entity
+    Loading org entity
+    Loading node app
+    Loading node index
+    Getting certs for tag: web
+    Exporting
+    subject= /O=pki.io/OU=webops/CN=web01
+    issuer= /O=pki.io/OU=webops/CN=web-root
+    notBefore=Apr  6 08:20:48 2015 GMT
+    notAfter=Jul  5 08:20:48 2015 GMT
 
 
 # Security
