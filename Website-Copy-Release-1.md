@@ -98,8 +98,5 @@ Report https://github.com/pki-io/docs/wiki/ThreatSpec-TMv0.1
 ## Email and twitter contact
 
 # Footer
-* General contact
-* Security contact
-* Privacy
 
     hello@pki.io | security@pki.io | privacy policy
