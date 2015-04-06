@@ -182,6 +182,8 @@ Take a look a look
     notBefore=Apr  6 08:20:48 2015 GMT
     notAfter=Jul  5 08:20:48 2015 GMT
 
+# Docs
+## Further guides
 
 # Security
 
@@ -219,8 +221,8 @@ Report https://github.com/pki-io/docs/wiki/ThreatSpec-TMv0.1
 
 ### Links to further docs
 
-# Docs
-## Further guides
+# How it works
+
 
 # Community and support
 * Link to source code https://github.com/pki-io
