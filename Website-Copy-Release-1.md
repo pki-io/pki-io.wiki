@@ -52,7 +52,7 @@ pki.io is designed to scale from 1 server to thousands, from 1 admin to enterpri
 ## Install pki.io
 
     $ wget ...
-    $ tar -C /usr/local/bin pki-io-v0.1.tar.gz
+    $ tar zxvf pki-io-linux-amd64.tar.gz -C /usr/local/bin
 
 ## Create an org
 
