@@ -20,6 +20,16 @@ If you'd like to be kept up to date...
 
 For the full roadmap to Version 1.0, see ...
 
+## Warning (geocities?)
+
+* Code is ugly and undocumented
+* Test coverage sucks
+* There are bugs
+* Important features missing
+* Documentation is minimal
+* Threat modelling only just started
+* Not audited, probably many security holes 
+
 # Benefits
 
 ## Easy
