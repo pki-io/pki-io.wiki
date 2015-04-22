@@ -9,7 +9,8 @@
 Announcement
 * Excited to announce...
 * First alpha release
-* Brief road map
+* Offline mode
+* Brief road map: generate keys on nodes, full api
 
 Brief benefits
 * Save time
