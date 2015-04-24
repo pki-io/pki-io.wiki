@@ -14,6 +14,6 @@ pki.io allows you to:
 * Save time - Fast and easy to use thanks to sensible defaults, minimal configuration options and an intuitive command line interface.
 * Keep growing - Scales with you, from one server to thousands, from startups to enterprises.
 
-We have already started working on Release 2 which will bring remote server key generation over SSH. In the meantime, we'd love your feedback so ...
+We have already started working on Release 2 which will bring remote server key generation over SSH. In the meantime, we'd love your feedback, so ...
 
 [Download and get started](http://localhost:4000/#gettingstarted)
