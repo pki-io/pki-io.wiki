@@ -10,7 +10,7 @@ We are excited to announce the first alpha release of pki.io, an open source pro
 
 pki.io allows you to:
 
-* Improve security - Deploy TLS by reusing existing trust relationships and standard crypto primitives.
+* Improve security - Deploy TLS by reusing existing trust relationships.
 * Save time - Fast and easy to use thanks to sensible defaults, minimal configuration options and an intuitive command line interface.
 * Keep growing - Scales with you, from one server to thousands, from startups to enterprises.
 
