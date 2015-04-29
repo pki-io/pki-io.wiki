@@ -2,7 +2,7 @@
 
 ![Make network encryption your business as usual](http://i.imgur.com/VyI4EmO.png)
 
-# Announcing pki.io -- Makes Network Encryption Easy & Scalable
+# Announcing pki.io -- Network Encryption Easier & Scalable
 
 ## Release 1 Is Here!
 
@@ -14,7 +14,7 @@ pki.io allows you to:
 
 * **Improve security** - Deploy TLS by reusing existing trust relationships.
 * **Save time** - Fast and easy to use thanks to sensible defaults, minimal configuration options and an intuitive command line interface.
-* Grow & scale your network - Scales with you, from one server to thousands, from startups to enterprises.
+* **Grow & scale your network** - Scales with you, from one server to thousands, from startups to enterprises.
 
 ## Release 2 Coming Soon
 
