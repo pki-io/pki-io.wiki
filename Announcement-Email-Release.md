@@ -2,7 +2,7 @@
 
 ![Make network encryption your business as usual](http://i.imgur.com/VyI4EmO.png)
 
-# Announcing pki.io -- Network Encryption, Easy & Scalable
+# Announcing pki.io -- Easier Network Encryption 
 
 ## Release 1 Is Here!
 
