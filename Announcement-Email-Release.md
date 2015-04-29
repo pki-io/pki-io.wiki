@@ -6,7 +6,7 @@
 
 ## Release 1 Is Here!
 
-We are excited to announce **pki.io**, which makes managing and deploying X.509 certificates easy and scalable. This first, **alpha** release operates in offline mode. You will be able to manage your organisation--create CAs and certificates with ease. 
+We are excited to announce **pki.io**, an open source project that makes managing and deploying X.509 certificates easy and scalable. This first, **alpha** release operates in offline mode. You will be able to manage your organisation--create CAs and certificates with ease. 
 
 ## Features & Benefits 
 
