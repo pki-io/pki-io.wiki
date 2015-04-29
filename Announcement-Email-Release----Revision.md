@@ -22,4 +22,4 @@ We are working on Release 2, which will bring remote server key generation over 
 
 We would love your feedback and your help, so...
 
-[Get started, Source Code on Github](https://github.com/pki-io)
+[Get Started: Source Code on Github](https://github.com/pki-io)
