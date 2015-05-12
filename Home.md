@@ -1,2 +1,3 @@
+# Wiki
 
-# Alternatives
+Welcome to the pki.io Wiki documentation.
