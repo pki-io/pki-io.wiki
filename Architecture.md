@@ -6,6 +6,8 @@
 
 ## Overview
 
+![Architecture Overview](https://raw.githubusercontent.com/pki-io/pki-io.github.io/master/images/architecture_overview.png)
+
 ![Architecture Overivew](https://raw.githubusercontent.com/wiki/pki-io/pki.io/images/architecture_overview_1.png)
 
 ![Service Hierarchy](https://raw.githubusercontent.com/wiki/pki-io/pki.io/images/service_hierarchy.png)
