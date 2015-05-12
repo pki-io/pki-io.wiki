@@ -1,12 +1,10 @@
-## Architecture
-
-### Design goals
+## Design goals
 
 * Separation of services. Do one thing and do it well. (SOA approach)
 * Security critical services only make outbound connections
 * Asynchronous using message bus
 
-### Overview
+## Overview
 
 ![Architecture Overivew](https://raw.githubusercontent.com/wiki/pki-io/pki.io/images/architecture_overview_1.png)
 
