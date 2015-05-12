@@ -1,8 +1,6 @@
 ## Architecture
 
-* Authentication and authorization using encryption and signing keys separate to any CA keys. Also includes separation of signing and encryption.
-
-### Architecture design goals
+### Design goals
 
 * Separation of services. Do one thing and do it well. (SOA approach)
 * Security critical services only make outbound connections
