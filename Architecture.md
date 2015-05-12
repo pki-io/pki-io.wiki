@@ -5,7 +5,6 @@
 * Asynchronous using message bus
 
 ## Overview
-![Architecture Overivew](https://raw.githubusercontent.com/wiki/pki-io/pki.io/images/architecture_overview.png)
 
 ![Architecture Overivew](https://raw.githubusercontent.com/wiki/pki-io/pki.io/images/architecture_overview_1.png)
 
