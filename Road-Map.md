@@ -1,1 +1,1 @@
-![roadmap](http://pki.io/img/roadmap.png)
+![roadmap](http://pki.io/images/roadmap.png)
