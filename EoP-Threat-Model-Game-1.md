@@ -1,5 +1,4 @@
-![Threat Model Component Sketch v1](https://raw.githubusercontent.com/pki-io/pki-io/master/threat_model_component_sketch_v1.png)
-[Threat Model Component Sketch v1](https://raw.githubusercontent.com/pki-io/pki-io/master/threat_model_component_sketch_v1.png)
+![Threat Model Component Sketch v1](https://raw.githubusercontent.com/pki-io/pki-io/master/images/threat_model_component_sketch_v1.png)
 
 * EoP Instructions can be found here: http://blogs.microsoft.com/cybertrust/2010/03/02/announcing-elevation-of-privilege-the-threat-modeling-game/
 * Original game download: http://www.microsoft.com/en-us/download/details.aspx?id=20303
