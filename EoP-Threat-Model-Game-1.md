@@ -165,7 +165,7 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=11&m=dda0700ef6d729
 
 > An attacker can make a service unavailable or unusable without ever authenticating and the problem persists after the attacker goes away
 
-# Threat
+## Threat
 
 This sounds like a fairly classic memory corruption or logic DoS that causing a process to crash and exit or completely hang. For the API service would by exploiting any bug that causes a panic, or a DoS in a reverse proxy if used. For the admin process this would have to cause a panic during or after document parsing.
 
@@ -176,5 +176,5 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=12&m=ddd8d5f3bd172a
 
 > An attacker can act as a 'man in the middle' because you don't authenticate endpoints of a network connection
 
-# Threat
+## Threat
  
