@@ -191,3 +191,12 @@ A MITM of a node bootstrap would also basically allow the attacker to replace an
 **Mitigation**
 
 Use system ssh command on the admin system instead of a different implementation. This will allow the admins to use existing SSH configuration and will support a wider range of configuration options than if we tried to implement anything ourselves. 
+
+# Card 13 - 2 of Spoofing
+_Fraser Scott 20150531_
+
+Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=13&m=7ffd3116d958c1eee9b50fedd2d0ef0546018902
+
+> An attacker could squat on the random port or socket that the server normally uses
+
+## Threat
