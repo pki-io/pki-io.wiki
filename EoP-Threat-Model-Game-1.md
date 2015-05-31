@@ -188,6 +188,6 @@ A MITM of a node bootstrap (e.g. ignoring host keys or other poor SSH config) co
 
 A MITM of a node bootstrap would also basically allow the attacker to replace any pki.io binaries sent with something malicious, resulting in a host compromise.
 
-### Mitigation
+**Mitigation**
 
 Use system ssh command on the admin system instead of a different implementation. This will allow the admins to use existing SSH configuration and will support a wider range of configuration options than if we tried to implement anything ourselves. 
