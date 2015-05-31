@@ -177,4 +177,17 @@ Card URL: http://eopgame.herokuapp.com/?s=oDI7TQh0LP7zoacx&c=12&m=ddd8d5f3bd172a
 > An attacker can act as a 'man in the middle' because you don't authenticate endpoints of a network connection
 
 ## Threat
- 
+
+For the API, from a network perspective, this should only ever cause a loss of availability to/from the API service. The real authentication comes from the encryption and signing of documents that are stored and shared through the API.
+
+## Threat
+
+A MITM of a node bootstrap (e.g. ignoring host keys or other poor SSH config) could allow an attacker to get hold of the pairing key being used. This would allow them to bootstrap further nodes, so they could potentially reserve "interesting" names as part of a wider attack. For example, if they managed to get a "vpn" pairing id during the bootstrap of vpn-02.mycompany.net then they could also register vpn-03.mycompany.net from a system they have full control over. This combined with other attacks (such as social engineering) could expose uses of the VPN service.
+
+## Threat
+
+A MITM of a node bootstrap would also basically allow the attacker to replace any pki.io binaries sent with something malicious, resulting in a host compromise.
+
+### Mitigation
+
+Use system ssh command on the admin system instead of a different implementation. This will allow the admins to use existing SSH configuration and will support a wider range of configuration options than if we tried to implement anything ourselves. 
